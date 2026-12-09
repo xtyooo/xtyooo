@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 212" width="860" height="212" role="img" aria-label="xtyooo profile hero banner (dark)">
+  <defs>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#11161f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-dark" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e2633" opacity="0.55"/>
+    </pattern>
+    <clipPath id="card-clip-dark">
+      <rect x="2" y="2" width="856" height="208" rx="14"/>
+    </clipPath>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.42; }
+      }
+      .pulse-dot {
+        animation: pulseDot 2.8s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect x="2" y="2" width="856" height="208" rx="14" fill="#11161f"/>
+    <rect x="2" y="2" width="856" height="208" fill="url(#dots-dark)"/>
+    <rect x="2" y="2" width="856" height="208" fill="url(#glow-dark)"/>
+
+    <!-- 右侧轻量架构与 Worktree 节点几何装饰 -->
+    <g opacity="0.55" fill="none" stroke="#334155" stroke-width="1.25">
+      <rect x="668" y="34" width="156" height="144" rx="12" stroke-dasharray="3 4"/>
+      <path d="M 696 64 L 696 148"/>
+      <path d="M 696 92 C 722 92, 722 68, 748 68 L 788 68"/>
+      <path d="M 696 118 C 722 118, 722 106, 748 106 L 796 106"/>
+      <path d="M 696 144 C 722 144, 722 144, 748 144 L 776 144"/>
+      <circle cx="696" cy="64" r="4.5" fill="#11161f" stroke="#60a5fa" stroke-width="1.8"/>
+      <circle cx="696" cy="148" r="4" fill="#11161f" stroke="#334155" stroke-width="1.5"/>
+      <circle cx="748" cy="68" r="4.5" fill="#60a5fa" stroke="none"/>
+      <circle cx="748" cy="106" r="4" fill="#11161f" stroke="#60a5fa" stroke-width="1.6"/>
+      <circle cx="748" cy="144" r="3.5" fill="#11161f" stroke="#334155" stroke-width="1.5"/>
+      <rect x="760" y="61" width="32" height="14" rx="4" fill="#161d29" stroke="#2a3441" stroke-width="1"/>
+      <rect x="760" y="99" width="40" height="14" rx="4" fill="#161d29" stroke="#2a3441" stroke-width="1"/>
+      <rect x="760" y="137" width="24" height="14" rx="4" fill="#161d29" stroke="#2a3441" stroke-width="1"/>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="856" height="208" rx="14" fill="none" stroke="#242c37" stroke-width="1.2"/>
+
+  <!-- 顶部状态标签 -->
+  <rect x="34" y="26" width="322" height="26" rx="13" fill="#161d29" stroke="#2a3441" stroke-width="1"/>
+  <circle class="pulse-dot" cx="49" cy="39" r="3.6" fill="#3fb950"/>
+  <text x="61" y="43" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#8b949e">AI Engineering · Full-Stack · Open Source</text>
+
+  <!-- 主标题与中文副标题 -->
+  <text x="34" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6" fill="#f0f6fc">Hi, I'm <tspan fill="url(#accent-dark)">xtyooo</tspan></text>
+  <text x="34" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" fill="#8b949e">全栈与 AI 工程开发者 · 专注 Coding Agent 工作流、开发工具链与高并发后端架构</text>
+
+  <!-- 底部技术方向标签 -->
+  <rect x="34" y="152" width="138" height="28" rx="7" fill="#161d29" stroke="#2a3441" stroke-width="1"/>
+  <text x="103.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#8b949e">AI Agent Tooling</text>
+  <rect x="182" y="152" width="132" height="28" rx="7" fill="#161d29" stroke="#2a3441" stroke-width="1"/>
+  <text x="248.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#8b949e">TypeScript &amp; Go</text>
+  <rect x="324" y="152" width="168" height="28" rx="7" fill="#161d29" stroke="#2a3441" stroke-width="1"/>
+  <text x="408.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#8b949e">Rust / Java / Python</text>
+  <rect x="502" y="152" width="112" height="28" rx="7" fill="#161d29" stroke="#2a3441" stroke-width="1"/>
+  <text x="558.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#8b949e">Cloud Native</text>
+</svg>
